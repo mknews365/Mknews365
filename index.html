@@ -1,16 +1,153 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK NEWS - Latest Headlines & Updates</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #b71c1c;
+            color: #fff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 1px;
+        }
+        nav {
+            background-color: #222;
+            padding: 10px 5%;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #ff5252;
+        }
+        .ticker {
+            background-color: #ffe082;
+            color: #222;
+            padding: 8px 5%;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 25px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        .card h2, .card h3 {
+            color: #b71c1c;
+            margin-bottom: 10px;
+        }
+        .meta {
+            font-size: 0.85rem;
+            color: #777;
+            margin-bottom: 12px;
+        }
+        .sidebar ul {
+            list-style: none;
+        }
+        .sidebar li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .sidebar li:last-child {
+            border-bottom: none;
+        }
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
 
-<!--
-**mknews365/Mknews365** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    <header>
+        <h1>MK NEWS</h1>
+        <span>Your Trusted Daily News Source</span>
+    </header>
 
-Here are some ideas to get you started:
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">National</a>
+        <a href="#">State & Local</a>
+        <a href="#">Business</a>
+        <a href="#">Sports</a>
+        <a href="#">Tech</a>
+    </nav>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    <div class="ticker">
+        BREAKING NEWS: Welcome to MK NEWS — Stay tuned for live updates throughout the day.
+    </div>
+
+    <div class="container">
+        <main>
+            <article class="card">
+                <h2>Top Story: Major Infrastructure Upgrades Announced for Region</h2>
+                <div class="meta">Published: December 10, 2026 | By MK News Desk</div>
+                <p>Local authorities have unveiled a comprehensive development plan aimed at improving road connectivity, public transit, and digital infrastructure over the coming year.</p>
+            </article>
+
+            <article class="card">
+                <h2>Technology Sector Sees Strong Growth in Regional Hubs</h2>
+                <div class="meta">Published: December 10, 2026 | By Tech Correspondent</div>
+                <p>Emerging startups and IT service providers continue to expand operations, creating new opportunities for skilled professionals across the state.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <div class="card">
+                <h3>Trending Headlines</h3>
+                <ul>
+                    <li><strong>Markets:</strong> Domestic indices open higher amid positive global cues.</li>
+                    <li><strong>Weather:</strong> Clear skies expected across coastal districts this week.</li>
+                    <li><strong>Sports:</strong> National cricket squad announces roster for upcoming series.</li>
+                    <li><strong>Education:</strong> University exam schedules released online.</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        &copy; 2026 MK NEWS. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
